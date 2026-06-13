@@ -37,3 +37,5 @@ tests/
 
 # save-data image di release (si distribuiscono via Releases, non nel repo) - NON committare
 CUSA*_sdimg_*
+CUSA07842.zip
+CUSA07992.zip

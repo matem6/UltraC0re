@@ -1,12 +1,11 @@
 # UltraC0re — Jak X (PS2-on-PS5) save-game exploit
 
-A research entry point for **Jak X: Combat Racing** (PS2 classic on PS5 — package `CUSA07842`, PS2 serial `SCUS-97429`), in the spirit of [mast1c0re](https://cturt.github.io/mast1c0re.html) and [Luac0re](https://github.com/Gezine/Luac0re).
+A research entry point for **Jak X: Combat Racing** (PS2 classic on PS5 — packages `CUSA07842` (US) / `CUSA07992` (EU), PS2 serial `SCUS-97429`), in the spirit of [mast1c0re](https://cturt.github.io/mast1c0re.html) and [Luac0re](https://github.com/Gezine/Luac0re).
 
 UltraC0re is a Jak X port/derivative of **gezine's [Luac0re](https://github.com/Gezine/Luac0re)** — the original Lua framework this work is based on and modified.
 
 > [!IMPORTANT]
-> **Only `CUSA07842` is supported** — the Jak X PS5 package from the physical **disc release**.
-> Every native offset in this project is hard-coded for that exact build. Any other package or region — a different digital release, the PAL/EU version (`CUSA07992`), etc. — ships a **different PS2-emulator build with different offsets and will not work**. Check your package ID before crafting the save.
+> **Supported packages: `CUSA07842` (US, disc release) and `CUSA07992` (EU).**
 
 ---
 
@@ -107,7 +106,7 @@ scripts/check_portable.py   flag PS2 titles whose emulator uses the same exact m
 ## Running it
 
 1. Get the crafted save from the GitHub **Releases** section and **re-sign the savedata for your own PSN account**, then import it to the console — follow the resigning guide: <https://github.com/n0llptr/remote_lua_loader/blob/main/SETUP.md>. (The Lua framework is baked into the released save; nothing else to deploy.)
-2. Launch Jak X (the **`CUSA07842`** disc release — no other build will work), load the save, and enter **Adventure** mode.
+2. Launch Jak X (**`CUSA07842`** or **`CUSA07992`** EU), load the save, and enter **Adventure** mode.
 3. When the cutscene starts, press **△ (Triangle)** to skip it and reach the trigger sooner — the exploit fires and the loader dialog appears (listening on `:8888`).
 
 ---
