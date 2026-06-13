@@ -1,0 +1,39 @@
+# dump di memoria dell'emulatore (binari Sony) - riferimento RE
+dumps/
+
+# output RE/decompilazione - NON committare
+analysis-output/
+
+# Build / IDE
+*.o
+*.elf
+__pycache__/
+*.pyc
+
+# Ghidra project (rigenerabile importando dumps/compiler.bin)
+ghidra_proj/
+
+# Tool di terze parti a pagamento - NON committare/redistribuire
+DXWatch*/
+
+
+# Memoria di ricerca/note interne - NON committare
+memory/
+
+# Dossier tecnico interno - NON committare
+DOSSIER_TECNICO_JAKX.md
+
+# Claude Code (settings/sessioni locali) - NON committare
+.claude/
+
+# ps5debug client/scripts (tooling di debug locale) - NON committare
+scripts/ps5debug/
+
+# script di analisi/RE (tooling locale) - NON committare
+scripts/analysis/
+
+# harness di test/debug (locale) - NON committare
+tests/
+
+# save-data image di release (si distribuiscono via Releases, non nel repo) - NON committare
+CUSA*_sdimg_*
